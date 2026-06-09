@@ -1,0 +1,92 @@
+<html>
+    <head>
+        <title>
+            Lab4
+        </title>
+    </head>
+
+    <body>
+
+<h2>Бланк заказа</h2>
+
+<form method="post">
+
+<h3>Товары</h3>
+
+<input type="checkbox" id="t1"> ЯсенКвасен — 340 руб<br>
+Количество:
+<select id="q1" onchange="checkProduct('t1','q1')">
+<option value="0">0</option>
+<option value="1">1</option>
+<option value="5">5</option>
+<option value="10">10</option>
+</select>
+
+<br><br>
+
+<input type="checkbox" id="t2"> Белое Золото — 780 руб<br>
+Количество:
+<select id="q2" onchange="checkProduct('t2','q2')">
+<option value="0">0</option>
+<option value="1">1</option>
+<option value="5">5</option>
+<option value="10">10</option>
+</select>
+
+<br><br>
+
+<input type="checkbox" id="t3"> Портер — 120 руб<br>
+Количество:
+<select id="q3" onchange="checkProduct('t3','q3')">
+<option value="0">0</option>
+<option value="1">1</option>
+<option value="5">5</option>
+<option value="10">10</option>
+</select>
+
+<br><br>
+
+<input type="checkbox" id="t4"> Питное — 450 руб<br>
+Количество:
+<select id="q4" onchange="checkProduct('t4','q4')">
+<option value="0">0</option>
+<option value="1">1</option>
+<option value="5">5</option>
+<option value="10">10</option>
+</select>
+
+<br><br>
+
+<input type="checkbox" id="t5"> Коллекция Мастера — 230 руб<br>
+Количество:
+<select id="q5" onchange="checkProduct('t5','q5')">
+<option value="0">0</option>
+<option value="1">1</option>
+<option value="5">5</option>
+<option value="10">10</option>
+</select>
+
+<br><br>
+
+<h3>Дополнительно</h3>
+
+<input type="checkbox" id="delivery" required> Нужна доставка
+
+<br><br>
+
+<button type="button" onclick="calculate()">Рассчитать</button>
+<input type="submit" onSubmit>
+
+</form>
+
+<h3>Результат</h3>
+
+Сумма за товар: <span id="sum">0</span> руб<br>
+Скидка: <span id="discount">0</span> руб<br>
+Доставка: <span id="deliveryCost">0</span> руб<br>
+<b>Итого: <span id="total">0</span> руб</b>
+
+<script src="script.js"></script>
+
+    </body>
+</html>
